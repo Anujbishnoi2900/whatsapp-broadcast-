@@ -1,0 +1,35 @@
+# ── Dependencies ────────────────────────────────────────────────────────────
+node_modules/
+
+# ── Environment variables — NEVER commit real credentials ───────────────────
+.env
+.env.local
+.env.*.local
+
+# ── WhatsApp session data — contains live browser auth, cookies, cache ───────
+# Push this to GitHub and anyone can hijack your WhatsApp account.
+.wwebjs_auth/
+.wwebjs_cache/
+
+# ── File uploads (user-uploaded media, processed files) ─────────────────────
+uploads/
+temp/
+
+# ── Logs ────────────────────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+
+# ── Build / coverage ─────────────────────────────────────────────────────────
+dist/
+coverage/
+
+# ── OS / Editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
